@@ -2,6 +2,9 @@
 
 Innovac is a full-stack web platform for Innovac Biotechnologies. It combines a public-facing company website with role-based portals for customers, employees, collaborators, supervisors, and administrators.
 
+**Live deployment:** <https://innovac96.vercel.app/>  
+**Website:** <https://innovacbiotech.com>
+
 The application presents biotech services and research offerings, provides access to reagents and courses, accepts internship and workshop registrations, and manages quotes and enquiries. Authenticated portals cover projects, tasks, research, attendance, documents, messaging, notifications, applications, orders, and operational administration.
 
 ## Highlights
@@ -162,6 +165,8 @@ Database connection test files are included at the repository root:
 
 ## Deployment
 
+The Vercel deployment is available at <https://innovac96.vercel.app/>.
+
 Build the application with:
 
 ```bash
@@ -179,5 +184,6 @@ Deploy the contents of `dist/` to a static hosting provider that supports SPA ro
 
 ## Repository
 
+- Live deployment: <https://innovac96.vercel.app/> 
 - Website: <https://innovacbiotech.com>
 - Repository: <https://github.com/numairbaig/Innovac>
